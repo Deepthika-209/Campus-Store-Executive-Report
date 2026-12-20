@@ -1,0 +1,45 @@
+============================================================
+CAMPUS STORE - DATA PROFILE
+============================================================
+
+1. DATASET OVERVIEW
+Total transactions: 40
+Unique order IDs: 40
+Number of categories: 3
+Regions covered: North, South
+Dates covered: 10
+Date range: 2026-11-01 to 2026-11-10
+
+2. COLUMN DATA TYPES
+order_id                    str
+sale_date        datetime64[us]
+category                    str
+region                      str
+quantity                  int64
+unit_price                int64
+order_revenue             int64
+
+3. MISSING VALUE CHECK
+order_id         0
+sale_date        0
+category         0
+region           0
+quantity         0
+unit_price       0
+order_revenue    0
+
+4. DATA QUALITY CHECKS
+Duplicate order IDs: 0
+Invalid quantities (<= 0): 0
+Invalid unit prices (<= 0): 0
+Missing or invalid dates: 0
+
+5. UNUSUAL OBSERVATION
+Order ID: CS025
+Quantity: 10
+Unit price: Rs. 20
+Order revenue: Rs. 200
+Assessment: This is a relatively high-quantity transaction. It is treated as valid because the quantity and price are positive and there is no evidence that the transaction is incorrect.
+
+6. PROFILING CONCLUSION
+The dataset is suitable for exploratory sales analysis, subject to the checks above. This is synthetic data and may not represent actual campus store purchasing behaviour.
